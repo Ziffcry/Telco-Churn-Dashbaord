@@ -12,10 +12,16 @@ service usage and churn behaviour.
 
 ## Dashboard preview
 
-![Customer churn overview showing 1,316 churned customers out of 5,000 and a churn rate of 26.32%](docs/screenshots/churn-overview.webp)
+**Home page**
+
+![Telecom Analytics navigation for the churn overview, customer segments and churn drivers](docs/screenshots/home.webp)
 
 <details>
 <summary>View the other three dashboard pages</summary>
+
+**Churn overview**
+
+![Customer churn overview showing 1,316 churned customers out of 5,000 and a churn rate of 26.32%](docs/screenshots/churn-overview.webp)
 
 **Customer segments**
 
@@ -24,10 +30,6 @@ service usage and churn behaviour.
 **Churn drivers and retention**
 
 ![Churn drivers ranked by influence alongside customer segments with high retention](docs/screenshots/churn-drivers.webp)
-
-**Home page**
-
-![Telecom Analytics navigation for the churn overview, customer segments and churn drivers](docs/screenshots/home.webp)
 
 </details>
 
