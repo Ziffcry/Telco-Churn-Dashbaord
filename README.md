@@ -10,6 +10,27 @@ The dashboard explores data from 5,000 customers, providing
 insights into customer demographics, subscription contracts,
 service usage and churn behaviour.
 
+## Dashboard preview
+
+![Customer churn overview showing 1,316 churned customers out of 5,000 and a churn rate of 26.32%](docs/screenshots/churn-overview.webp)
+
+<details>
+<summary>View the other three dashboard pages</summary>
+
+**Customer segments**
+
+![Customer segments by partner status, gender, contract type, internet service and online security](docs/screenshots/customer-segments.webp)
+
+**Churn drivers and retention**
+
+![Churn drivers ranked by influence alongside customer segments with high retention](docs/screenshots/churn-drivers.webp)
+
+**Home page**
+
+![Telecom Analytics navigation for the churn overview, customer segments and churn drivers](docs/screenshots/home.webp)
+
+</details>
+
 ## Project Objectives
 
 - Analyse customer churn patterns and trends.
@@ -71,10 +92,13 @@ and identifies customer segments with higher retention.
 
 ## Repository Structure
 
-Telco-Customer-Churn-Dashboard/
+```text
+Telco-Churn-Dashboard/
+├── docs/screenshots/
 ├── Churn Dashboard.pbix
 ├── Telco Churn Dashboard.pdf
 └── README.md
+```
 
 ## How to Use
 
